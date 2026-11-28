@@ -2,7 +2,7 @@
 
 ## Status
 
-**Phase 1 (Infrastructure Building)**: System not yet activated or tested in production.
+**Phase 1.** Governance rules are not enforced. The keys are test keys. The `blvm` node is the product. Its manual is [docs.btcdecoded.org/blvm](https://docs.btcdecoded.org/blvm/). Release status is [SYSTEM_STATUS.md](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
 
 Contains the Bitcoin Commons governance and implementation ecosystem, managed by the BTCDecoded GitHub organization. It implements the constitutional governance model described in the [**Bitcoin Commons Compact**](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md) and related governance repositories.
 
@@ -11,7 +11,7 @@ Contains the Bitcoin Commons governance and implementation ecosystem, managed by
 - **Infrastructure Complete**: All core components implemented
 - **Not Yet Activated**: Governance rules are not enforced
 - **Test Keys Only**: No real cryptographic enforcement
-- **Experimental Software**: Use at your own risk
+- **Node**: The node is documented in the manual. This repository does not ship it.
 
 ## 📁 Project Structure
 
@@ -144,7 +144,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Warning
 
-Experimental software in active development. Use at your own risk. Do not deploy in production until Phase 2 activation.
+Governance enforcement stays off until Phase 2. This warning is about the governance rules, not the node.
 
 
 
