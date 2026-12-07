@@ -10,7 +10,7 @@ repository = "https://github.com/BTCDecoded/blvm-commons"
 
 [dependencies]
 # Protocol layer for Block and Transaction types
-blvm-protocol = ">=0.1, <1"
+blvm-protocol = "0.1"
 # Web framework
 axum = "0.7"
 tokio = { version = "1", features = ["full"] }
@@ -32,7 +32,7 @@ hmac = "0.12"
 hex = "0.4"
 
 # Governance crypto primitives
-blvm-sdk = ">=0.1, <1"
+blvm-sdk = "0.1"
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }
